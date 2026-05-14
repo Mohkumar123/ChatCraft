@@ -19,7 +19,7 @@ const port = process.env.PORT || 5000
 
 app.use(cookieParser())
 app.use(cors({
-    origin: https://chatcraft-1-dcxq.onrender.com,
+    origin:"https://chatcraft-1-dcxq.onrender.com",
     credentials:true
 }))
 
