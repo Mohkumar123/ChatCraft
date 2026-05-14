@@ -1,0 +1,24 @@
+# Query: GenWeb.ai
+# ContextLines: 1
+
+4 results - 4 files
+
+client\src\components\LoginModal.jsx:
+  69                                      <span >Welcome to</span>
+  70:                                     <span className='bg-linear-to-r from-purple-400 to-blue-400 bg-clip-text text-transparent'>GenWeb.ai</span>
+  71                                  </h2>
+
+client\src\pages\Generate.jsx:
+  93                          This process may take several minutes.
+  94:                         ChatCraft.ai focuses on quality, not shortcuts.
+  95                      </p>
+
+client\src\pages\Pricing.jsx:
+  14          credits: 100,
+  15:         description: "Perfect to explore ChatCraft.ai",
+  16          features: [
+
+server\controllers\billing.controller.js:
+  19              product_data:{
+  20:               name:`ChatCraft.ai ${planType.toUpperCase()} plan`  
+  21              },
