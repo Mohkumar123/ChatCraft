@@ -7,6 +7,7 @@ import { serverUrl } from '../App'
 import axios from 'axios'
 import { setUserData } from '../redux/userSlice'
 import { useNavigate } from 'react-router-dom'
+import TestimonialsAndFeedback from "../components/TestimonialsAndFeedback";
 
 function Home() {
 
@@ -203,7 +204,7 @@ function Home() {
 
             )}
 
-
+            <TestimonialsAndFeedback />
 
             <footer className='border-t border-white/10 py-10 text-center text-sm text-zinc-500'>
                 &copy; {new Date().getFullYear()} ChatCraft.ai

@@ -1,11 +1,11 @@
 export const PLANS = {
   free: {
     price: 0,
-    credits: 100,
+    credits: 500,
     plan: "free",
   },
   pro: {
-    price: 499,
+    price: 999,
     credits: 500,
     plan: "pro",
   },
